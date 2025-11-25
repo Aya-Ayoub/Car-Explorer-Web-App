@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="../output.css" rel="stylesheet">
+  <title>All Cars</title>
+</head>
+<body class="page-bg min-h-screen">
+
+  <header class="p-4 bg-page-surface shadow flex justify-between items-center">
+    <h1 class="text-2xl font-bold" style="color: var(--text)">All Cars</h1>
+
+    <div class="flex gap-6 text-lg">
+      <a href="index.html" class="hover:opacity-70" style="color: var(--text)">Home</a>
+      <a href="cars.html" class="hover:opacity-70" style="color: var(--text)">All Cars</a>
+      <a href="favorites.html" class="hover:opacity-70" style="color: var(--text)">Favorites</a>
+      <a href="compare.html" class="hover:opacity-70" style="color: var(--text)">Compare</a>
+    </div>
+
+    <button id="theme-toggle" class="button-action">Switch Theme</button>
+  </header>
+
+  <main class="p-6 max-w-5xl mx-auto">
+    <div class="mb-6 flex flex-col sm:flex-row gap-4 items-start sm:items-center">
+
+      <div class="flex-1">
+        <label for="search-input" class="block text-sm font-medium mb-1" style="color: var(--text)">Search by Brand or Model</label>
+        <input
+          type="text"
+          id="search-input"
+          placeholder="Brand or Model"
+          class="w-full p-3 border rounded-lg shadow-sm focus:ring-2 focus:ring-sport-500 focus:border-sport-500 dark:bg-gray-800 dark:text-white dark:border-gray-700"
+        />
+      </div>
+
+      <div class="w-48">
+        <label for="type-filter" class="block text-sm font-medium mb-1" style="color: var(--text)">Filter by Type</label>
+        <select
+          id="type-filter"
+          class="w-full p-3 border rounded-lg shadow-sm focus:ring-2 focus:ring-sport-500 focus:border-sport-500 dark:bg-gray-800 dark:text-white dark:border-gray-700"
+        >
+          <option value="">All Types</option>
+          <option value="sports">Sports</option>
+          <option value="suv">SUV</option>
+          <option value="compact">Compact</option>
+          <option value="hybrid">Hybrid</option>
+          <option value="electric">Electric</option>
+          <option value="luxury">Luxury</option>
+          <option value="sedan">Sedan</option>
+        </select>
+      </div>
+
+      <div class="w-48">
+        <label for="sort-price" class="block text-sm font-medium mb-1" style="color: var(--text)">Sort by Price</label>
+        <select id="sort-price" class="w-full p-3 border rounded-lg">
+          <option value="">Random</option>
+          <option value="asc">Low → High</option>
+          <option value="desc">High → Low</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="cars-container" class="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+
+    </div>
+  </main>
+
+  <script type="module" src="../js/app.js"></script>
+</body>
+</html>

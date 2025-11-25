@@ -1,0 +1,70 @@
+[
+  {
+    "id": 1,
+    "brand": "Dodge",
+    "model": "Model S",
+    "year": 2022,
+    "horsepower": 670,
+    "price": 100000,
+    "img": "https://images.hgmsites.net/lrg/2020-dodge-challenger-srt-hellcat-rwd-angular-front-exterior-view_100812521_l.jpg",
+    "description": "Fast electric car",
+    "type": "electric"
+  },
+  {
+    "id": 2,
+    "brand": "Jeep",
+    "model": "Wrangler",
+    "year": 2021,
+    "horsepower": 285,
+    "price": 90000,
+    "img": "https://img.goodfon.com/wallpaper/nbig/e/2d/jeep-wrangler-customized-black.webp",
+    "description": "Rugged off-road SUV",
+    "type": "suv"
+  },
+  {
+    "id": 3,
+    "brand": "Tesla",
+    "model": "Model S",
+    "year": 2022,
+    "horsepower": 670,
+    "price": 79999,
+    "img": "https://airows.com/.image/t_share/MTI5MDAyOTE3NzU4ODAxMTcw/tesla-model-s.jpg",
+    "description": "Fast electric car",
+    "type": "electric"
+  },
+  {
+    "id": 4,
+    "brand": "Ford",
+    "model": "Mustang",
+    "year": 2020,
+    "horsepower": 450,
+    "price": 55999,
+    "img": "https://d2bq9obxtvkjtt.cloudfront.net/images/cars/2021/2021-ford-mustang-418515-640-01.jpg",
+    "description": "Classic American muscle car",
+    "type": "sports"
+  },
+  {
+    "id": 5,
+    "brand": "Toyota",
+    "model": "Camry",
+    "year": 2021,
+    "horsepower": 203,
+    "price": 24999,
+    "img": "https://static.toyotabharat.com/images/showroom/new-camry/engine-force-516x253.jpg",
+    "description": "Reliable family sedan",
+    "type": "sedan"
+  },
+  {
+    "id": 6,
+    "brand": "BMW",
+    "model": "M3",
+    "year": 2021,
+    "horsepower": 473,
+    "price": 69999,
+    "img": "https://cdn.motor1.com/images/mgl/1ZQrxK/s1/2023-bmw-m3-cs-first-drive-review.webp",
+    "description": "Sporty German sedan",
+    "type": "sports"
+  }
+]
+
+
