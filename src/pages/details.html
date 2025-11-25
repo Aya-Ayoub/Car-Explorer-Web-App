@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="../output.css" rel="stylesheet">
+  <title>Car Details</title>
+</head>
+<body class="page-bg min-h-screen">
+
+  <header class="p-4 bg-page-surface shadow flex justify-between items-center">
+    <h1 class="text-2xl font-bold" style="color: var(--text)">Car Details</h1>
+    <div class="flex gap-6 text-lg">
+    <a href="index.html" class="hover:opacity-70" style="color: var(--text)">Home</a>
+    <a href="cars.html" class="hover:opacity-70" style="color: var(--text)">All Cars</a>
+    <a href="favorites.html" class="hover:opacity-70" style="color: var(--text)">Favorites</a>
+    <a href="compare.html" class="hover:opacity-70" style="color: var(--text)">Compare</a>
+  </div>
+    <button id="theme-toggle" class="button-action">Switch Theme</button>
+  </header>
+
+  <main class="p-6 max-w-4xl mx-auto" id="details-container">
+    <p class="skeleton h-64 w-full"></p>
+  </main>
+
+  <script type="module" src="../js/app.js"></script>
+</body>
+</html>

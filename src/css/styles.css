@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+:root {
+
+  --brand: #10b981;          
+  --brand-contrast: #ffffff;
+  --brand-muted: #d1fae5;
+  --brand-accent: #065f46;
+
+  --page-bg: #f3f4f6;     
+  --surface: #ffffff;
+  --text: #0f172a;         
+  --subtext: #475569;     
+}
+
+
+body.theme-sport {
+  --brand: #ef4444;        
+  --brand-contrast: #000000;
+  --brand-muted: #fee2e2;
+  --brand-accent: #7f1d1d;
+
+  --page-bg: #0b0b0b;
+  --surface: #0f1724;
+  --text: #f8fafc;
+  --subtext: #cbd5e1;
+}
+
+.compare-table th,
+.compare-table td {
+  border-color: #d1d5db; 
+  background-color: #fff;
+  color: #111;
+}
+
+body.theme-sport .compare-table th,
+body.theme-sport .compare-table td {
+  border-color: #ffffff; 
+  background-color: #1f1f1f; 
+  color: #ffffff; 
+}
+
+
+body.theme-sport .compare-table thead th {
+  background-color: #111; 
+}
+
+
+@layer components {
+  .car-card {
+    @apply p-4 rounded-2xl shadow-soft bg-page-surface;
+    background-color: var(--surface);
+    color: var(--text);
+  }
+  .button-action {
+    @apply px-4 py-2 rounded inline-flex items-center justify-center font-semibold;
+    background-color: var(--brand);
+    color: var(--brand-contrast);
+  }
+
+  .skeleton {
+    @apply animate-pulse bg-gray-200 rounded;
+    background-color: rgba(0,0,0,0.06);
+  }
+}
+
+
+.text-muted { color: var(--subtext) }
+.page-bg { background-color: var(--page-bg) }
